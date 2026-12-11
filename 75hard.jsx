@@ -1,5 +1,5 @@
 // 75//HARD — 75 Hard challenge checklist for Übersicht (standalone: no Obsidian needed)
-// Install: double-click install.command in this repo (https://github.com/SlicingReaper/75-hard-widget).
+// Install: double-click install.command in this repo (https://github.com/aguashah/75-hard-widget).
 // Backend: ~/Library/Application Support/STUDYTERM/standalone/bin/hard75.py · data: …/standalone/data/hard75.json
 //
 //   Tap the bottom line → start Day 1 (tap twice to confirm when it would replace a running attempt).
