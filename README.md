@@ -1,5 +1,7 @@
 # 🔥 75//HARD — 75 Hard challenge tracker
 
+**▶ [Play / try it live in your browser](https://slicingreaper.github.io/widgets/?w=hard75)**: the real widget code, no install.
+
 ![macOS](https://img.shields.io/badge/macOS-Übersicht-3ef0ff?style=flat-square&logo=apple&logoColor=white&labelColor=040914) ![Vibecoded](https://img.shields.io/badge/vibecoded-with%20Claude-ff5ad9?style=flat-square&labelColor=040914)
 
 The 75 Hard checklist on your desktop: do all seven tasks every day for 75 days. Miss one and you start again at Day 1.
